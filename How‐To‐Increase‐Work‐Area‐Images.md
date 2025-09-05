@@ -9,3 +9,6 @@ To add additional images:
 ![pushstock1](https://github.com/user-attachments/assets/96b8bed7-5459-469c-b160-ae7223bd1493)
 ![pushstock2](https://github.com/user-attachments/assets/0f88dd04-5f50-49e6-ba07-6100e9ad5ffb)
 ![tapestockglue](https://github.com/user-attachments/assets/95caaa77-ab98-4b3e-bf82-f6b73112a94a)
+![xyaxis](https://github.com/user-attachments/assets/6413afd8-96c7-404c-9c65-db993e93e341)
+![probeup](https://github.com/user-attachments/assets/6a7eb635-0fe4-488a-b616-5a06d169c71a)
+![probedown](https://github.com/user-attachments/assets/f634dd94-6549-4547-bff7-9909abae0154)
