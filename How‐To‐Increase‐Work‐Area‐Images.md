@@ -12,3 +12,7 @@ To add additional images:
 ![xyaxis](https://github.com/user-attachments/assets/6413afd8-96c7-404c-9c65-db993e93e341)
 ![probeup](https://github.com/user-attachments/assets/6a7eb635-0fe4-488a-b616-5a06d169c71a)
 ![probedown](https://github.com/user-attachments/assets/f634dd94-6549-4547-bff7-9909abae0154)
+![configandrun1](https://github.com/user-attachments/assets/27720bfa-7ddc-455e-aa98-781f3ad06a96)
+![zoominconfigandrun1](https://github.com/user-attachments/assets/c25e4c8d-83b0-43ff-b168-9a420896be03)
+![configandrun2](https://github.com/user-attachments/assets/6f414633-999d-497a-b785-f6441300e9f6)
+![configandrun3](https://github.com/user-attachments/assets/877807e8-8360-4065-9f35-f45631bcdd99)
